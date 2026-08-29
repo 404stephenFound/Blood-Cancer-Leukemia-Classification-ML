@@ -1,0 +1,16 @@
+# Dataset directories (Too large for standard Git repos, ~2.96 GB)
+TRAINING/
+TESTING/
+
+# Python cache & build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Operating system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
